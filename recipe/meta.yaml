@@ -1,4 +1,4 @@
-{% set version = "1.4.3" %}
+{% set version = "1.6.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/skynet_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/skynet/skynet_{{ version }}.tar.gz
-  sha256: 310db17bef0a770856e067f8b84d3765b67c0077bac8deb8ea1a6230f3b84521
+  sha256: d1744c8cf2e021ef4edf1c50ed919fcc38ab29c1778f9f6a6b552994bad9023b
 
 build:
-  number: 4
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
