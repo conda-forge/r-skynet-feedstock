@@ -3,7 +3,7 @@
 
 package:
   name: r-skynet
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d1744c8cf2e021ef4edf1c50ed919fcc38ab29c1778f9f6a6b552994bad9023b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
